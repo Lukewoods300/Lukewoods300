@@ -11,3 +11,6 @@ I build small, sharp tools for my own daily use and keep them public here.
 | [MacH](https://github.com/Lukewoods300/MacH) | macOS health/inventory scanner with a redaction engine, so machine reports can be shared safely | Swift |
 | [Waystation](https://github.com/Lukewoods300/Waystation) | Binaural audio generator driven by a JSON session library | Swift |
 
+## Project documentation
+
+See [PROJECT_INDEX.md](PROJECT_INDEX.md) for the project registry, architecture entry points, constraints, and AI-agent navigation guidance.
